@@ -1,0 +1,106 @@
+{
+  "sample_count": 36,
+  "category_accuracy": 0.9444444444444444,
+  "urgency_accuracy": 0.9444444444444444,
+  "spam_flag_accuracy": 1.0,
+  "per_category": {
+    "angry": {
+      "count": 4,
+      "category_correct": 4,
+      "category_accuracy": 1.0,
+      "urgency_correct": 4,
+      "urgency_accuracy": 1.0,
+      "spam_correct": 4,
+      "spam_accuracy": 1.0
+    },
+    "fee": {
+      "count": 5,
+      "category_correct": 5,
+      "category_accuracy": 1.0,
+      "urgency_correct": 5,
+      "urgency_accuracy": 1.0,
+      "spam_correct": 5,
+      "spam_accuracy": 1.0
+    },
+    "location": {
+      "count": 4,
+      "category_correct": 4,
+      "category_accuracy": 1.0,
+      "urgency_correct": 4,
+      "urgency_accuracy": 1.0,
+      "spam_correct": 4,
+      "spam_accuracy": 1.0
+    },
+    "other": {
+      "count": 8,
+      "category_correct": 8,
+      "category_accuracy": 1.0,
+      "urgency_correct": 8,
+      "urgency_accuracy": 1.0,
+      "spam_correct": 8,
+      "spam_accuracy": 1.0
+    },
+    "spam": {
+      "count": 5,
+      "category_correct": 5,
+      "category_accuracy": 1.0,
+      "urgency_correct": 5,
+      "urgency_accuracy": 1.0,
+      "spam_correct": 5,
+      "spam_accuracy": 1.0
+    },
+    "timing": {
+      "count": 5,
+      "category_correct": 5,
+      "category_accuracy": 1.0,
+      "urgency_correct": 5,
+      "urgency_accuracy": 1.0,
+      "spam_correct": 5,
+      "spam_accuracy": 1.0
+    },
+    "vague": {
+      "count": 5,
+      "category_correct": 3,
+      "category_accuracy": 0.6,
+      "urgency_correct": 3,
+      "urgency_accuracy": 0.6,
+      "spam_correct": 5,
+      "spam_accuracy": 1.0
+    }
+  },
+  "errors": [
+    {
+      "id": "S26",
+      "expected": "vague",
+      "predicted": "other",
+      "expected_urgency": "normal",
+      "predicted_urgency": "normal",
+      "message": "Hi, can you help me?"
+    },
+    {
+      "id": "S27",
+      "expected": "vague",
+      "predicted": "vague",
+      "expected_urgency": "normal",
+      "predicted_urgency": "low",
+      "message": "Need details."
+    },
+    {
+      "id": "S28",
+      "expected": "vague",
+      "predicted": "other",
+      "expected_urgency": "normal",
+      "predicted_urgency": "normal",
+      "message": "Tell me more about the academy."
+    },
+    {
+      "id": "S29",
+      "expected": "vague",
+      "predicted": "vague",
+      "expected_urgency": "normal",
+      "predicted_urgency": "low",
+      "message": "Hello???"
+    }
+  ],
+  "note": "Synthetic hand-authored test set; results are optimistic and not real-world performance evidence."
+}

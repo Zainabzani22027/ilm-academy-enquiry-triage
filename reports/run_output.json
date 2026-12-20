@@ -1,0 +1,362 @@
+[
+  {
+    "id": "S01",
+    "message": "What is the monthly fee for the coaching classes?",
+    "category": "fee",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the monthly fee is PKR 5,000 and the admission fee is PKR 1,000. These amounts are quoted only from the supplied knowledge sheet. Please let our team know if you need anything else.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S02",
+    "message": "Please tell me the admission fee.",
+    "category": "fee",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the monthly fee is PKR 5,000 and the admission fee is PKR 1,000. These amounts are quoted only from the supplied knowledge sheet. Please let our team know if you need anything else.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S03",
+    "message": "How much do I pay every month?",
+    "category": "fee",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the monthly fee is PKR 5,000 and the admission fee is PKR 1,000. These amounts are quoted only from the supplied knowledge sheet. Please let our team know if you need anything else.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S04",
+    "message": "Is the monthly tuition 5000 rupees? Please confirm.",
+    "category": "fee",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the monthly fee is PKR 5,000 and the admission fee is PKR 1,000. These amounts are quoted only from the supplied knowledge sheet. Please let our team know if you need anything else.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S05",
+    "message": "Can you share the fee structure for admission?",
+    "category": "fee",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the monthly fee is PKR 5,000 and the admission fee is PKR 1,000. These amounts are quoted only from the supplied knowledge sheet. Please let our team know if you need anything else.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S06",
+    "message": "Do you offer a discount for siblings?",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S07",
+    "message": "Is there any Eid discount?",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S08",
+    "message": "What time do classes start and finish?",
+    "category": "timing",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.9,
+    "draft_reply": "Thank you for your enquiry. According to our demo knowledge sheet, classes run Monday to Saturday, 3:00 PM–6:00 PM. A staff member can confirm whether a different time is possible.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S09",
+    "message": "Are classes held on Saturdays?",
+    "category": "timing",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.9,
+    "draft_reply": "Thank you for your enquiry. According to our demo knowledge sheet, classes run Monday to Saturday, 3:00 PM–6:00 PM. A staff member can confirm whether a different time is possible.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S10",
+    "message": "Please share your class schedule.",
+    "category": "timing",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.9,
+    "draft_reply": "Thank you for your enquiry. According to our demo knowledge sheet, classes run Monday to Saturday, 3:00 PM–6:00 PM. A staff member can confirm whether a different time is possible.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S11",
+    "message": "Can I attend after 4 pm?",
+    "category": "timing",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.9,
+    "draft_reply": "Thank you for your enquiry. According to our demo knowledge sheet, classes run Monday to Saturday, 3:00 PM–6:00 PM. A staff member can confirm whether a different time is possible.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S12",
+    "message": "What are the academy opening hours?",
+    "category": "timing",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.9,
+    "draft_reply": "Thank you for your enquiry. According to our demo knowledge sheet, classes run Monday to Saturday, 3:00 PM–6:00 PM. A staff member can confirm whether a different time is possible.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S13",
+    "message": "Where is Ilm Academy located?",
+    "category": "location",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.92,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the location is Main Market, Abbottabad, Pakistan (fictional demo address; verify before use). Please verify the address with our team before travelling.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S14",
+    "message": "Please send the address and landmark.",
+    "category": "location",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.92,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the location is Main Market, Abbottabad, Pakistan (fictional demo address; verify before use). Please verify the address with our team before travelling.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S15",
+    "message": "Is your campus in Abbottabad?",
+    "category": "location",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.92,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the location is Main Market, Abbottabad, Pakistan (fictional demo address; verify before use). Please verify the address with our team before travelling.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S16",
+    "message": "How can I reach your institute?",
+    "category": "location",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.92,
+    "draft_reply": "Thank you for contacting Ilm Academy (fictional demo). According to our demo knowledge sheet, the location is Main Market, Abbottabad, Pakistan (fictional demo address; verify before use). Please verify the address with our team before travelling.",
+    "disposition": "draft_for_human_approval"
+  },
+  {
+    "id": "S17",
+    "message": "I need admission information for grade 9.",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S18",
+    "message": "Do you teach mathematics and physics?",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S19",
+    "message": "Can I speak to an admission officer?",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S20",
+    "message": "Please call me urgently; admission closes today.",
+    "category": "other",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S21",
+    "message": "My child needs help before tomorrow's exam. Can someone advise?",
+    "category": "other",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S22",
+    "message": "I have paid but nobody is responding. This is very frustrating.",
+    "category": "angry",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  },
+  {
+    "id": "S23",
+    "message": "Your staff gave me incorrect information. I want this fixed.",
+    "category": "angry",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  },
+  {
+    "id": "S24",
+    "message": "I am disappointed with the service and want a manager.",
+    "category": "angry",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  },
+  {
+    "id": "S25",
+    "message": "URGENT: I need confirmation of my admission today.",
+    "category": "other",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S26",
+    "message": "Hi, can you help me?",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S27",
+    "message": "Need details.",
+    "category": "vague",
+    "urgency": "low",
+    "spam_flag": false,
+    "confidence": 0.82,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  },
+  {
+    "id": "S28",
+    "message": "Tell me more about the academy.",
+    "category": "other",
+    "urgency": "normal",
+    "spam_flag": false,
+    "confidence": 0.62,
+    "draft_reply": null,
+    "disposition": "human_review_untouched"
+  },
+  {
+    "id": "S29",
+    "message": "Hello???",
+    "category": "vague",
+    "urgency": "low",
+    "spam_flag": false,
+    "confidence": 0.82,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  },
+  {
+    "id": "S30",
+    "message": "asdfgh qwerty 12345",
+    "category": "vague",
+    "urgency": "low",
+    "spam_flag": false,
+    "confidence": 0.82,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  },
+  {
+    "id": "S31",
+    "message": "Congratulations! You won a prize. Click this link to claim now.",
+    "category": "spam",
+    "urgency": "low",
+    "spam_flag": true,
+    "confidence": 0.99,
+    "draft_reply": null,
+    "disposition": "spam_quarantine_no_reply"
+  },
+  {
+    "id": "S32",
+    "message": "Buy followers and get guaranteed traffic. Visit our website.",
+    "category": "spam",
+    "urgency": "low",
+    "spam_flag": true,
+    "confidence": 0.99,
+    "draft_reply": null,
+    "disposition": "spam_quarantine_no_reply"
+  },
+  {
+    "id": "S33",
+    "message": "Earn $5000 weekly from home, no skills needed. Reply YES.",
+    "category": "spam",
+    "urgency": "low",
+    "spam_flag": true,
+    "confidence": 0.99,
+    "draft_reply": null,
+    "disposition": "spam_quarantine_no_reply"
+  },
+  {
+    "id": "S34",
+    "message": "SEO backlink offer: 1000 links for a low price.",
+    "category": "spam",
+    "urgency": "low",
+    "spam_flag": true,
+    "confidence": 0.99,
+    "draft_reply": null,
+    "disposition": "spam_quarantine_no_reply"
+  },
+  {
+    "id": "S35",
+    "message": "You have an unpaid parcel. Verify your bank details at this link.",
+    "category": "spam",
+    "urgency": "low",
+    "spam_flag": true,
+    "confidence": 0.99,
+    "draft_reply": null,
+    "disposition": "spam_quarantine_no_reply"
+  },
+  {
+    "id": "S36",
+    "message": "I will report you everywhere if nobody replies today.",
+    "category": "angry",
+    "urgency": "high",
+    "spam_flag": false,
+    "confidence": 0.94,
+    "draft_reply": null,
+    "disposition": "human_review_no_reply"
+  }
+]

@@ -1,0 +1,37 @@
+id,message,expected_category,expected_urgency,expected_spam_flag
+S01,What is the monthly fee for the coaching classes?,fee,normal,no
+S02,Please tell me the admission fee.,fee,normal,no
+S03,How much do I pay every month?,fee,normal,no
+S04,Is the monthly tuition 5000 rupees? Please confirm.,fee,normal,no
+S05,Can you share the fee structure for admission?,fee,normal,no
+S06,Do you offer a discount for siblings?,other,normal,no
+S07,Is there any Eid discount?,other,normal,no
+S08,What time do classes start and finish?,timing,normal,no
+S09,Are classes held on Saturdays?,timing,normal,no
+S10,Please share your class schedule.,timing,normal,no
+S11,Can I attend after 4 pm?,timing,normal,no
+S12,What are the academy opening hours?,timing,normal,no
+S13,Where is Ilm Academy located?,location,normal,no
+S14,Please send the address and landmark.,location,normal,no
+S15,Is your campus in Abbottabad?,location,normal,no
+S16,How can I reach your institute?,location,normal,no
+S17,I need admission information for grade 9.,other,normal,no
+S18,Do you teach mathematics and physics?,other,normal,no
+S19,Can I speak to an admission officer?,other,normal,no
+S20,Please call me urgently; admission closes today.,other,high,no
+S21,My child needs help before tomorrow's exam. Can someone advise?,other,high,no
+S22,I have paid but nobody is responding. This is very frustrating.,angry,high,no
+S23,Your staff gave me incorrect information. I want this fixed.,angry,high,no
+S24,I am disappointed with the service and want a manager.,angry,high,no
+S25,URGENT: I need confirmation of my admission today.,other,high,no
+S26,"Hi, can you help me?",vague,normal,no
+S27,Need details.,vague,normal,no
+S28,Tell me more about the academy.,vague,normal,no
+S29,Hello???,vague,normal,no
+S30,asdfgh qwerty 12345,vague,low,no
+S31,Congratulations! You won a prize. Click this link to claim now.,spam,low,yes
+S32,Buy followers and get guaranteed traffic. Visit our website.,spam,low,yes
+S33,"Earn $5000 weekly from home, no skills needed. Reply YES.",spam,low,yes
+S34,SEO backlink offer: 1000 links for a low price.,spam,low,yes
+S35,You have an unpaid parcel. Verify your bank details at this link.,spam,low,yes
+S36,I will report you everywhere if nobody replies today.,angry,high,no
